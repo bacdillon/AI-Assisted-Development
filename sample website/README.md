@@ -3,7 +3,8 @@
 # 🍔 QuickBite — Marketing Website
 
 A fast, single-page marketing site for **QuickBite**, the most reliable way to get great food from local restaurants, delivered fast, accurately and affordably.
-sit-sctp-dba-git-exercise.web.app/
+<br>
+[sit-sctp-dba-git-exercise.web.app/](https://sit-sctp-dba-git-exercise.web.app/)
 
 ## 🌟 Highlights
 
