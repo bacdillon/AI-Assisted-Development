@@ -1,0 +1,55 @@
+# Dillon Bac
+
+# 🍔 QuickBite — Marketing Website
+
+A fast, single-page marketing site for **QuickBite**, the most reliable way to get great food from local restaurants, delivered fast, accurately and affordably.
+
+## 🌟 Highlights
+
+- 🍽️ **Three audiences, one page** — converts customers, restaurant partners and drivers.
+- ⚡ **Zero build, zero dependencies** — pure HTML, CSS and vanilla JS.
+- 🎨 **Re-themeable in seconds** — all brand colours live in CSS custom properties.
+- ♿ **Works without JavaScript** — interactivity is progressive enhancement.
+- 📱 **Responsive** — looks great from phone to desktop.
+
+## ℹ️ Features
+
+- Food order
+- Delivery tracking
+- Payments
+- Customer support
+- Restaurant partners
+- Driver partners
+- FAQs
+
+## 🍔 Featured Brands
+- Crave
+- Stuff'd
+- Mr Bean
+- Jollibean
+- Old Chang Kee
+- Polar Puffs & Cakes
+- Good Bites
+
+It's three static files (`index.html`, `styles.css`, `script.js`) with no framework and no build step, so it loads fast and is trivial to host anywhere.
+
+## 🚀 Usage
+
+Just open the file in a browser:
+
+```bash
+open index.html
+```
+
+To edit, change the copy in `index.html`, the theme colours in `:root` at the top of `styles.css`, or the interactions in `script.js`.
+
+## ⬇️ Installation
+
+No installation or build step. To serve it locally over HTTP:
+
+```bash
+python3 -m http.server 8000   # then visit http://localhost:8000
+```
+
+Deploy by uploading the folder to any static host — GitHub Pages, Netlify, Vercel or Cloudflare.
+Pages all work with no configuration.
