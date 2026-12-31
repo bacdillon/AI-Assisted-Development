@@ -10,5 +10,4 @@ Chope Your Kopi First is a web app for ordering Singapore coffee and tea before 
 # 🍔 QuickBite - Marketing Website
 
 A fast, single-page marketing site for **QuickBite**, the most reliable way to get great food from local restaurants, delivered fast, accurately and affordably.
-<br>
-[sit-sctp-dba-git-exercise.web.app/](https://sit-sctp-dba-git-exercise.web.app/)
+    [sit-sctp-dba-git-exercise.web.app/](https://sit-sctp-dba-git-exercise.web.app/)
