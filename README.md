@@ -1,5 +1,3 @@
-# AI App Building (Vibe Coding)
-
 # Chope Your Kopi First
 Chope Your Kopi First is a web app for ordering Singapore coffee and tea before you get to the shop. You pick your drink on your phone, pay, and collect it without joining the queue. It was built on Lovable, a tool that builds apps from written instructions.
 
